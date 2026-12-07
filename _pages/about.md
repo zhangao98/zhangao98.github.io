@@ -59,6 +59,20 @@ For the full publication list, please see the [publication page](https://zhangao
 
 <br>
 
+<div class="paper-row">
+  <div>
+    <span class="paper-title">Graph Neural Networks Over the Air for Decentralized Tasks in Wireless Networks</span><br>
+    <strong>Zhan Gao</strong> and Deniz Gunduz<br>
+    <strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2025
+  </div>
+
+  <img
+    src="{{ '/images/AirGNN_TSP26.png' | relative_url }}"
+    alt=""
+    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
+  >
+</div>
+
 <div class="pub-item">
   <div class="pub-title">Graph Neural Networks Over the Air for Decentralized Tasks in Wireless Networks</div>
   <div class="pub-authors"><strong><u>Zhan Gao</u></strong> and Deniz Gunduz</div>
