@@ -7,6 +7,26 @@ redirect_from:
   - /about.html
 ---
 
+<style>
+  .paper-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(240px, 35%);
+    align-items: center;
+    gap: 24px;
+    margin: 24px 0;
+  }
+
+  @media (min-width: 1200px) {
+    .paper-row {
+      grid-template-columns: max-content 240px;
+    }
+
+    .paper-row .paper-title {
+      white-space: nowrap;
+    }
+  }
+</style>
+
 Zhan Gao is an Assistant Professor of Robotics in [the Department of Mechanical Engineering](https://mech.hku.hk/) at [the University of Hong Kong](https://www.hku.hk). His research mainly focuses on multi-robot systems, with particular interests in their information fusion, safety-critical control, and intelligent coordination.
 
 He received his Ph.D. in Computer Science from the University of Cambridge, supervised by [Prof. Amanda Prorok](https://www.cst.cam.ac.uk/people/asp45), his M.S.E. in Systems Engineering from the University of Pennsylvania, supervised by [Prof. Alejandro Ribeiro](https://alelab.engineering.upenn.edu/alejandro-ribeiro/), and his M.Eng. in Signal and Information Processing from Peking University, supervised by Prof. Anhong Dang. Prior to joining the University of Hong Kong, he worked as a Research Associate in the Department of Electrical and Electronic Engineering at Imperial College London, hosted by [Prof. Deniz Gunduz](https://profiles.imperial.ac.uk/d.gunduz), and a Visiting Academic in the Department of Computer Science and Technology at the University of Cambridge, hosted by Prof. Amanda Prorok. 
@@ -22,30 +42,18 @@ I am always looking for strong candidates to join the lab as **PostDoc / PhD / R
 
 For the full publication list, please see the [publication page](https://zhangao98.github.io/publications/).
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) min(240px, 35%); align-items: center; gap: 24px; margin: 24px 0;">
-<div class="pub-item">
-  <div class="pub-title">Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong>, Guang Yang, and Amanda Prorok</div>
-  <div class="pub-venue"><strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025 - <strong><em>Media Promotion by T-RO</em></strong></div>
-</div>
-  <img
-    src="{{ '/images/T-RO.png' | relative_url }}"
-    alt=""
-    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px; transform: translateX(clamp(0px, calc(25vw - 200px), 140px));"
-  >
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) min(240px, 35%); align-items: center; gap: 24px; margin: 24px 0;">
+<div class="paper-row">
   <div>
-    Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation<br>
+    <span class="paper-title">Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation</span><br>
     <strong>Zhan Gao</strong>, Guang Yang, and Amanda Prorok<br>
     <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025
     &middot; <strong><em>Media Promotion by T-RO</em></strong>
   </div>
+
   <img
     src="{{ '/images/T-RO.png' | relative_url }}"
     alt=""
-    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px; transform: translateX(clamp(0px, calc(25vw - 200px), 140px));"
+    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
   >
 </div>
 
