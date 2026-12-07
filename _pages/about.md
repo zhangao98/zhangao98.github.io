@@ -27,8 +27,17 @@ For the full publication list, please see the [publication page](https://zhangao
     display: grid;
     grid-template-columns: minmax(0, 1fr) min(240px, 35%);
     align-items: center;
-    gap: 32px 24px;
+    gap: 20px 24px;
     margin: 24px 0;
+  }
+
+  .paper-list > .full-row {
+    grid-column: 1 / -1;
+  }
+
+  .paper-list > .openings-text {
+    max-width: 760px;
+    margin: 0;
   }
 
   .paper-list > img {
@@ -51,6 +60,28 @@ For the full publication list, please see the [publication page](https://zhangao
 </style>
 
 <div class="paper-list">
+  <h1 class="full-row" style="color: #8C1515; margin: 0;">Openings</h1>
+
+  <p class="openings-text">
+    I am always looking for strong candidates to join the lab as
+    <strong>PostDoc / PhD / RA / Interns / Visiting Students</strong>.
+    We welcome applicants interested in automatic control, robot learning,
+    foundation models, multimodal sensing, and multi-robot communications.
+    Students who have hands-on experience working with real robots or are
+    familiar with data communication mechanisms on real hardware are preferred.
+    If you are an <strong>HKU student (BEng. or MSc.)</strong> interested in doing
+    research with me, please feel free to drop me an email.
+  </p>
+  <img src="{{ '/images/openings.png' | relative_url }}" alt="">
+
+  <div class="full-row">
+    <h1 style="color: #2e59b8; margin-top: 0;">Selected Publications</h1>
+    <p style="margin-bottom: 0;">
+      For the full publication list, please see the
+      <a href="{{ '/publications/' | relative_url }}">publication page</a>.
+    </p>
+  </div>
+  
   <div>
     <span class="paper-title">Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation</span><br>
     <strong>Zhan Gao</strong>, Guang Yang, and Amanda Prorok<br>
