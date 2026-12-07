@@ -28,17 +28,17 @@ For the full publication list, please see the [publication page](https://zhangao
   <div class="pub-venue"><strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025 - <strong><em>Media Promotion by T-RO</em></strong></div>
 </div>
 
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 24px 0;">
-  <div style="flex: 1 1 320px; min-width: 0;">
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) min(220px, 35%); align-items: center; gap: 16px; width: 100%; margin: 24px 0;">
+  <div>
     Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation<br>
     <strong>Zhan Gao</strong>, Guang Yang, and Amanda Prorok<br>
     <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025
     &middot; <strong><em>Media Promotion by T-RO</em></strong>
   </div>
   <img
-  src="{{ '/images/papers/navigation.png' | relative_url }}"
-  alt="TRO26"
-  style="display: block; width: 220px; max-width: 100%; height: auto; border-radius: 6px;"
+    src="{{ '/images/T-RO.png' | relative_url }}"
+    alt=""
+    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
   >
 </div>
 
