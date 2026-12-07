@@ -57,7 +57,7 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025
     &middot; <strong><em>Media Promotion by T-RO</em></strong>
   </div>
-  <img src="{{ '/images/T-RO.png' | relative_url }}" alt="">
+  <img src="{{ '/images/TRO26.png' | relative_url }}" alt="">
 
   <div>
     <span class="paper-title">Graph Neural Networks Over the Air for Decentralized Tasks in Wireless Networks</span><br>
@@ -86,15 +86,14 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>Conference on Robot Learning (CoRL)</em></strong>, 2024
   </div>
   <img src="{{ '/images/CoRL24.png' | relative_url }}" alt="">
-</div>
 
-<div class="pub-item">
-  <div class="pub-title">Environment Optimization for Multi-Agent Navigation</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong> and Amanda Prorok</div>
-  <div class="pub-venue"><strong><em>IEEE International Conference on Robotics and Automation (ICRA)</em></strong>, 2023</div>
+  <div>
+    <span class="paper-title">Environment Optimization for Multi-Agent Navigation</span><br>
+    <strong><u>Zhan Gao</u></strong> and Amanda Prorok<br>
+    <strong><em>IEEE International Conference on Robotics and Automation (ICRA)</em></strong>, 2023
+  </div>
+  <img src="{{ '/images/T-RO.png' | relative_url }}" alt="">
 </div>
-
-<br>
 
 <div class="pub-item">
   <div class="pub-title">Online Control Barrier Functions for Decentralized Multi-Agent Navigation</div>
