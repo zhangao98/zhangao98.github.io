@@ -13,15 +13,6 @@ He received his Ph.D. in Computer Science from the University of Cambridge, supe
 
 His research has been published in leading journals and conferences, such as IEEE T-RO, TSP, TCOM, RA-L, CoRL, and ICRA. He has received several awards such as the Ganster Engineering Fellowship, the Manjushri Fellowship, and the Best Paper Award Finalist in IEEE MRS 2023. 
 
-<span style="color: #8C1515;">Openings</span>
-======
-I am always looking for strong candidates to join the lab as **PostDoc / PhD / RA / Interns / Visiting Students**. We welcome applicants interested in automatic control, robot learning, foundation models, multimodal sensing, and multi-robot communications. Students who have hands-on experience working with real robots or are familar with data communication mechanisms on real hardware are preferred - If you are an **HKU student (BEng. or MSc.)** interested in doing research with me, please feel free to drop me an email.
-
-<span style="color: #2F5FD0;">Selected Publications</span>
-======
-
-For the full publication list, please see the [publication page](https://zhangao98.github.io/publications/).
-
 <style>
   .paper-list {
     display: grid;
