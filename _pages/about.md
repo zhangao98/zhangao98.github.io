@@ -93,15 +93,14 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>IEEE International Conference on Robotics and Automation (ICRA)</em></strong>, 2023
   </div>
   <img src="{{ '/images/T-RO.png' | relative_url }}" alt="">
-</div>
 
-<div class="pub-item">
-  <div class="pub-title">Online Control Barrier Functions for Decentralized Multi-Agent Navigation</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong>, Guang Yang, and Amanda Prorok</div>
-  <div class="pub-venue"><strong><em>IEEE International Symposium on Multi-Robot & Multi-Agent Systems (MRS)</em></strong>, 2023 - <strong><em>Best Paper Award Finalist</em></strong></div>
+  <div>
+    <span class="paper-title">Online Control Barrier Functions for Decentralized Multi-Agent Navigation</span><br>
+    <strong><u>Zhan Gao</u></strong>, Guang Yang, and Amanda Prorok<br>
+    <strong><em>IEEE International Symposium on Multi-Robot & Multi-Agent Systems (MRS)</em></strong>, 2023 - <strong><em>Best Paper Award Finalist</em></strong>
+  </div>
+  <img src="{{ '/images/MRS23.png' | relative_url }}" alt="">
 </div>
-
-<br>
 
 <div class="pub-item">
   <div class="pub-title">Learning Stochastic Graph Neural Networks with Constrained Variance</div>
