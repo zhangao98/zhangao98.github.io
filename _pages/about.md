@@ -51,19 +51,28 @@ His research has been published in leading journals and conferences, such as IEE
 </style>
 
 <div class="paper-list">
-  <h1 class="full-row" style="color: #8C1515; margin: 0;">Openings</h1>
+  <div style="max-width: 760px;">
+    <p>Zhan Gao is an Assistant Professor of Robotics in <a href="https://mech.hku.hk/">the Department of Mechanical Engineering</a> at <a href="https://www.hku.hk">the University of Hong Kong</a>. His research mainly focuses on multi-robot systems, with particular interests in their information fusion, safety-critical control, and intelligent coordination.</p>
 
-  <p class="openings-text">
-    I am always looking for strong candidates to join the lab as
-    <strong>PostDoc / PhD / RA / Interns / Visiting Students</strong>.
-    We welcome applicants interested in automatic control, robot learning,
-    foundation models, multimodal sensing, and multi-robot communications.
-    Students who have hands-on experience working with real robots or are
-    familiar with data communication mechanisms on real hardware are preferred.
-    If you are an <strong>HKU student (BEng. or MSc.)</strong> interested in doing
-    research with me, please feel free to drop me an email.
-  </p>
+    <p>He received his Ph.D. in Computer Science from the University of Cambridge, supervised by <a href="https://www.cst.cam.ac.uk/people/asp45">Prof. Amanda Prorok</a>, his M.S.E. in Systems Engineering from the University of Pennsylvania, supervised by <a href="https://alelab.engineering.upenn.edu/alejandro-ribeiro/">Prof. Alejandro Ribeiro</a>, and his M.Eng. in Signal and Information Processing from Peking University, supervised by Prof. Anhong Dang. Prior to joining the University of Hong Kong, he worked as a Research Associate in the Department of Electrical and Electronic Engineering at Imperial College London, hosted by <a href="https://profiles.imperial.ac.uk/d.gunduz">Prof. Deniz Gunduz</a>, and a Visiting Academic in the Department of Computer Science and Technology at the University of Cambridge, hosted by Prof. Amanda Prorok.</p>
+
+    <p style="margin-bottom: 0;">His research has been published in leading journals and conferences, such as IEEE T-RO, TSP, TCOM, RA-L, CoRL, and ICRA. He has received several awards such as the Ganster Engineering Fellowship, the Manjushri Fellowship, and the Best Paper Award Finalist in IEEE MRS 2023.</p>
+  </div>
   <img src="{{ '/images/openings.png' | relative_url }}" alt="">
+
+  <div class="full-row">
+    <h1 style="color: #8C1515; margin-top: 0;">Openings</h1>
+    <p class="openings-text" style="max-width: 760px; margin: 0;">
+      I am always looking for strong candidates to join the lab as
+      <strong>PostDoc / PhD / RA / Interns / Visiting Students</strong>.
+      We welcome applicants interested in automatic control, robot learning,
+      foundation models, multimodal sensing, and multi-robot communications.
+      Students who have hands-on experience working with real robots or are
+      familiar with data communication mechanisms on real hardware are preferred.
+      If you are an <strong>HKU student (BEng. or MSc.)</strong> interested in doing
+      research with me, please feel free to drop me an email.
+    </p>
+  </div>
 
   <div class="full-row">
     <h1 style="color: #2e59b8; margin-top: 0;">Selected Publications</h1>
