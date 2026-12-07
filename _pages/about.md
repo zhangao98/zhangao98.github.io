@@ -23,54 +23,48 @@ I am always looking for strong candidates to join the lab as **PostDoc / PhD / R
 For the full publication list, please see the [publication page](https://zhangao98.github.io/publications/).
 
 <style>
-  .paper-row {
+  .paper-list {
     display: grid;
     grid-template-columns: minmax(0, 1fr) min(240px, 35%);
     align-items: center;
-    gap: 24px;
+    gap: 32px 24px;
     margin: 24px 0;
   }
 
+  .paper-list > img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 6px;
+  }
+
   @media (min-width: 1200px) {
-    .paper-row {
+    .paper-list {
       grid-template-columns: max-content 240px;
     }
 
-    .paper-row .paper-title {
+    .paper-list .paper-title {
       white-space: nowrap;
     }
   }
 </style>
 
-<div class="paper-row">
+<div class="paper-list">
   <div>
     <span class="paper-title">Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation</span><br>
     <strong>Zhan Gao</strong>, Guang Yang, and Amanda Prorok<br>
     <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025
     &middot; <strong><em>Media Promotion by T-RO</em></strong>
   </div>
+  <img src="{{ '/images/T-RO.png' | relative_url }}" alt="">
 
-  <img
-    src="{{ '/images/T-RO.png' | relative_url }}"
-    alt=""
-    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
-  >
-</div>
-
-<br>
-
-<div class="paper-row">
   <div>
     <span class="paper-title">Graph Neural Networks Over the Air for Decentralized Tasks in Wireless Networks</span><br>
     <strong>Zhan Gao</strong> and Deniz Gunduz<br>
     <strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2025
   </div>
-
-  <img
-    src="{{ '/images/AirGNN_TSP26.png' | relative_url }}"
-    alt=""
-    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
-  >
+  <img src="{{ '/images/AirGNN_TSP26.png' | relative_url }}" alt="">
 </div>
 
 <div class="pub-item">
