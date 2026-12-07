@@ -123,7 +123,5 @@ For the full publication list, please see the [publication page](https://zhangao
   <img src="{{ '/images/TSP21.png' | relative_url }}" alt="">
 </div>
 
-<br>
-
 For the full publication list, please see the [publication page](https://zhangao98.github.io/publications/).
 
