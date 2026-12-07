@@ -35,11 +35,10 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025
     &middot; <strong><em>Media Promotion by T-RO</em></strong>
   </div>
-
   <img
     src="{{ '/images/T-RO.png' | relative_url }}"
     alt=""
-    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
+    style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px; transform: translateX(clamp(0px, calc(25vw - 200px), 140px));"
   >
 </div>
 
