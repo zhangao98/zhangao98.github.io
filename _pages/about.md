@@ -72,23 +72,14 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>Nature Portfolio npj Robotics</em></strong>, 2026 - <strong><em>Homepage Hero Image by Nature Protfolio npj Robotics</em></strong>
   </div>
   <img src="{{ '/images/npj26.png' | relative_url }}" alt="">
+
+  <div>
+    <span class="paper-title">ReCoDe: Reinforcement Learning-based Dynamic Constraint Design for Multi-Agent Coordination</span><br>
+    Michael Amir, Guang Yang, <strong>Zhan Gao</strong>, Keisuke Okumura, Heedo Woo, Amanda Prorok<br>
+    <strong><em>Conference on Robot Learning (CoRL)</em></strong>, 2025
+  </div>
+  <img src="{{ '/images/npj26.png' | relative_url }}" alt="">
 </div>
-
-<div class="pub-item">
-  <div class="pub-title">Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers</div>
-  <div class="pub-authors">Keisuke Okumura, Guang Yang, <strong><u>Zhan Gao</u></strong>, Heedo Woo, and Amanda Prorok</div>
-  <div class="pub-venue"><strong><em>Nature Portfolio npj Robotics</em></strong>, 2026 - <strong><em>Homepage Hero Image by Nature Protfolio npj Robotics</em></strong></div>
-</div>
-
-<br>
-
-<div class="pub-item">
-  <div class="pub-title">ReCoDe: Reinforcement Learning-based Dynamic Constraint Design for Multi-Agent Coordination</div>
-  <div class="pub-authors">Michael Amir, Guang Yang, <strong><u>Zhan Gao</u></strong>, Keisuke Okumura, Heedo Woo, Amanda Prorok</div>
-  <div class="pub-venue"><strong><em>Conference on Robot Learning (CoRL)</em></strong>, 2025</div>
-</div>
-
-<br>
 
 <div class="pub-item">
   <div class="pub-title">Provably Safe Online Multi-Agent Navigation in Unknown Environments</div>
