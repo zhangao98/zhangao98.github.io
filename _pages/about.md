@@ -65,15 +65,14 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2025
   </div>
   <img src="{{ '/images/AirGNN_TSP26.png' | relative_url }}" alt="">
-</div>
 
-<div class="pub-item">
-  <div class="pub-title">Graph Neural Networks Over the Air for Decentralized Tasks in Wireless Networks</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong> and Deniz Gunduz</div>
-  <div class="pub-venue"><strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2025</div>
+  <div>
+    <span class="paper-title">Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers</span><br>
+    Keisuke Okumura, Guang Yang, <strong>Zhan Gao</strong>, Heedo Woo, and Amanda Prorok<br>
+    <strong><em>Nature Portfolio npj Robotics</em></strong>, 2026 - <strong><em>Homepage Hero Image by Nature Protfolio npj Robotics</em></strong>
+  </div>
+  <img src="{{ '/images/npj26.png' | relative_url }}" alt="">
 </div>
-
-<br>
 
 <div class="pub-item">
   <div class="pub-title">Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers</div>
