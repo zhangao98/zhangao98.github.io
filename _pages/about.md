@@ -78,7 +78,7 @@ For the full publication list, please see the [publication page](https://zhangao
     Michael Amir, Guang Yang, <strong>Zhan Gao</strong>, Keisuke Okumura, Heedo Woo, Amanda Prorok<br>
     <strong><em>Conference on Robot Learning (CoRL)</em></strong>, 2025
   </div>
-  <img src="{{ '/images/npj26.png' | relative_url }}" alt="">
+  <img src="{{ '/images/CoRL25.png' | relative_url }}" alt="">
 </div>
 
 <div class="pub-item">
