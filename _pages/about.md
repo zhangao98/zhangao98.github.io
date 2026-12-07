@@ -94,7 +94,7 @@ redirect_from:
   <div>
     <span class="paper-title">Concrete Multi-Agent Path Planning Enabling Kinodynamically Aggressive Maneuvers</span><br>
     Keisuke Okumura, Guang Yang, <strong>Zhan Gao</strong>, Heedo Woo, and Amanda Prorok<br>
-    <strong><em>Nature Portfolio npj Robotics</em></strong>, 2026 - <strong><em>Homepage Hero Image by Nature Protfolio npj Robotics</em></strong>
+    <strong><em>Nature Portfolio npj Robotics</em></strong>, 2026 - <strong><em>Homepage Hero Image of Nature Protfolio npj Robotics</em></strong>
   </div>
   <img src="{{ '/images/npj26.png' | relative_url }}" alt="">
 
