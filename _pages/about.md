@@ -36,7 +36,7 @@ For the full publication list, please see the [publication page](https://zhangao
     &middot; <strong><em>Media Promotion by T-RO</em></strong>
   </div>
   <img
-    src="{{ '/images/T-RO.png' | relative_url }}"
+    src="https://zhangao98.github.io/images/T-RO.png"
     alt=""
     style="display: block; width: 100%; height: auto; margin: 0; border-radius: 6px;"
   >
