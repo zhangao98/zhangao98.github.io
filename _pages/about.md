@@ -107,28 +107,20 @@ For the full publication list, please see the [publication page](https://zhangao
     <strong><em>IEEE International Symposium on Multi-Robot & Multi-Agent Systems (MRS)</em></strong>, 2023 - <strong><em>Best Paper Award Finalist</em></strong>
   </div>
   <img src="{{ '/images/MRS23.png' | relative_url }}" alt="">
-</div>
 
-<div class="pub-item">
-  <div class="pub-title">Learning Stochastic Graph Neural Networks with Constrained Variance</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong> and Elvin Isufi</div>
-  <div class="pub-venue"><strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2023</div>
-</div>
+  <div>
+    <span class="paper-title">Wide and Deep Graph Neural Network with Distributed Online Learning</span><br>
+    <strong><u>Zhan Gao</u></strong>, Fernando Gama, and Alejandro Ribeiro<br>
+    <strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2022
+  </div>
+  <img src="{{ '/images/TSP22.png' | relative_url }}" alt="">
 
-<br>
-
-<div class="pub-item">
-  <div class="pub-title">Wide and Deep Graph Neural Network with Distributed Online Learning</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong>, Fernando Gama, and Alejandro Ribeiro</div>
-  <div class="pub-venue"><strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2022</div>
-</div>
-
-<br>
-
-<div class="pub-item">
-  <div class="pub-title">Balancing Rates and Variance via Adaptive Batch-Size for Stochastic Optimization Problems</div>
-  <div class="pub-authors"><strong><u>Zhan Gao</u></strong>, Alec Koppel, and Alejandro Ribeiro</div>
-  <div class="pub-venue"><strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2022</div>
+  <div>
+    <span class="paper-title">Stochastic Graph Neural Networks</span><br>
+    <strong><u>Zhan Gao</u></strong>, Elvin Isufi, and Alejandro Ribeiro<br>
+    <strong><em>IEEE Transactions on Signal Processing (TSP)</em></strong>, 2021
+  </div>
+  <img src="{{ '/images/TSP21.png' | relative_url }}" alt="">
 </div>
 
 <br>
