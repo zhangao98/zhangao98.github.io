@@ -84,19 +84,20 @@ redirect_from:
     <img src="{{ '/images/npj_general.png' | relative_url }}" alt="">
   </div>
 
-  <div class="full-row">
-    <h1 style="color: #8C1515; margin-top: 0;">Openings</h1>
-    <p class="openings-text">
-      I am always looking for strong candidates to join the lab as
-      <strong>PostDoc / PhD / RA / Interns / Visiting Students</strong>.
-      We welcome applicants interested in automatic control, robot learning,
-      foundation models, multimodal sensing, and multi-robot communications.
-      Students who have hands-on experience working with real robots or are
-      familiar with data communication mechanisms on real hardware are preferred.
-      If you are an <strong>HKU student (BEng. or MSc.)</strong> interested in doing
-      research with me, please feel free to drop me an email.
-    </p>
-  </div>
+<div>
+  <h1 style="color: #8C1515; margin-top: 0;">Openings</h1>
+  <p class="openings-text">
+    I am always looking for strong candidates to join the lab as
+    <strong>PostDoc / PhD / RA / Interns / Visiting Students</strong>.
+    We welcome applicants interested in automatic control, robot learning,
+    foundation models, multimodal sensing, and multi-robot communications.
+    Students who have hands-on experience working with real robots or are
+    familiar with data communication mechanisms on real hardware are preferred.
+    If you are an <strong>HKU student (BEng. or MSc.)</strong> interested in doing
+    research with me, please feel free to drop me an email.
+  </p>
+</div>
+<img src="{{ '/images/openings.png' | relative_url }}" alt="">
 
   <div class="full-row">
     <h1 style="color: #2e59b8; margin-top: 0;">Selected Publications</h1>
