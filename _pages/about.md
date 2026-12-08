@@ -16,21 +16,38 @@ redirect_from:
     margin: 24px 0;
   }
 
-  .paper-list > .full-row {
+  .paper-list > .full-row,
+  .paper-list > .about-row {
     grid-column: 1 / -1;
   }
 
-  .paper-list > .openings-text {
-    max-width: 760px;
+  .paper-list > .about-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) min(240px, 35%);
+    align-items: center;
+    gap: 24px;
+  }
+
+  .about-text,
+  .openings-text {
+    max-width: 770px;
+  }
+
+  .paper-list .openings-text {
     margin: 0;
   }
 
-  .paper-list > img {
+  .paper-list > img,
+  .about-row > img {
     display: block;
     width: 100%;
     height: auto;
     margin: 0;
     border-radius: 6px;
+  }
+
+  .about-row > img {
+    justify-self: center;
   }
 
   @media (min-width: 1200px) {
@@ -41,22 +58,35 @@ redirect_from:
     .paper-list .paper-title {
       white-space: nowrap;
     }
+
+    .paper-list > .about-row {
+      grid-template-columns: minmax(0, 1fr) 240px;
+      column-gap: 74px;
+    }
+
+    .about-row > img {
+      width: 340px;
+      max-width: none;
+    }
   }
 </style>
 
 <div class="paper-list">
-  <div style="max-width: 770px;">
-    <p>Zhan Gao is an Assistant Professor of Robotics in <a href="https://mech.hku.hk/">the Department of Mechanical Engineering</a> at <a href="https://www.hku.hk">the University of Hong Kong</a>. His research mainly focuses on multi-robot systems, with particular interests in their information fusion, safety-critical control, and intelligent coordination.</p>
+  <div class="about-row">
+    <div class="about-text">
+      <p>Zhan Gao is an Assistant Professor of Robotics in <a href="https://mech.hku.hk/">the Department of Mechanical Engineering</a> at <a href="https://www.hku.hk">the University of Hong Kong</a>. His research mainly focuses on multi-robot systems, with particular interests in their information fusion, safety-critical control, and intelligent coordination.</p>
 
-    <p>He received his Ph.D. in Computer Science from the University of Cambridge, supervised by <a href="https://www.cst.cam.ac.uk/people/asp45">Prof. Amanda Prorok</a>, his M.S.E. in Systems Engineering from the University of Pennsylvania, supervised by <a href="https://alelab.engineering.upenn.edu/alejandro-ribeiro/">Prof. Alejandro Ribeiro</a>, and his M.Eng. in Signal and Information Processing from Peking University, supervised by Prof. Anhong Dang. Prior to joining the University of Hong Kong, he worked as a Research Associate in the Department of Electrical and Electronic Engineering at Imperial College London, hosted by <a href="https://profiles.imperial.ac.uk/d.gunduz">Prof. Deniz Gunduz</a>, and a Visiting Academic in the Department of Computer Science and Technology at the University of Cambridge, hosted by Prof. Amanda Prorok.</p>
+      <p>He received his Ph.D. in Computer Science from the University of Cambridge, supervised by <a href="https://www.cst.cam.ac.uk/people/asp45">Prof. Amanda Prorok</a>, his M.S.E. in Systems Engineering from the University of Pennsylvania, supervised by <a href="https://alelab.engineering.upenn.edu/alejandro-ribeiro/">Prof. Alejandro Ribeiro</a>, and his M.Eng. in Signal and Information Processing from Peking University, supervised by Prof. Anhong Dang. Prior to joining the University of Hong Kong, he worked as a Research Associate in the Department of Electrical and Electronic Engineering at Imperial College London, hosted by <a href="https://profiles.imperial.ac.uk/d.gunduz">Prof. Deniz Gunduz</a>, and a Visiting Academic in the Department of Computer Science and Technology at the University of Cambridge, hosted by Prof. Amanda Prorok.</p>
 
-    <p style="margin-bottom: 0;">His research has been published in leading journals and conferences, such as IEEE T-RO, TSP, TCOM, RA-L, CoRL, and ICRA. He has received several awards such as the Ganster Engineering Fellowship, the Manjushri Fellowship, and the Best Paper Award Finalist in IEEE MRS 2023.</p>
+      <p style="margin-bottom: 0;">His research has been published in leading journals and conferences, such as IEEE T-RO, TSP, TCOM, RA-L, CoRL, and ICRA. He has received several awards such as the Ganster Engineering Fellowship, the Manjushri Fellowship, and the Best Paper Award Finalist in IEEE MRS 2023.</p>
+    </div>
+
+    <img src="{{ '/images/npj_general.png' | relative_url }}" alt="">
   </div>
-  <img src="{{ '/images/openings.png' | relative_url }}" alt="">
 
   <div class="full-row">
     <h1 style="color: #8C1515; margin-top: 0;">Openings</h1>
-    <p class="openings-text" style="max-width: 770px; margin: 0;">
+    <p class="openings-text">
       I am always looking for strong candidates to join the lab as
       <strong>PostDoc / PhD / RA / Interns / Visiting Students</strong>.
       We welcome applicants interested in automatic control, robot learning,
@@ -75,7 +105,7 @@ redirect_from:
       <a href="{{ '/publications/' | relative_url }}">publication page</a>.
     </p>
   </div>
-  
+
   <div>
     <span class="paper-title">Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation</span><br>
     <strong>Zhan Gao</strong>, Guang Yang, and Amanda Prorok<br>
