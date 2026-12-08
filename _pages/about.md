@@ -81,7 +81,7 @@ redirect_from:
       <p style="margin-bottom: 0;">His research has been published in leading journals and conferences, such as IEEE T-RO, TSP, TCOM, RA-L, CoRL, and ICRA. He has received several awards such as the Ganster Engineering Fellowship, the Manjushri Fellowship, and the Best Paper Award Finalist in IEEE MRS 2023.</p>
     </div>
 
-    <img src="{{ '/images/npj_general.png' | relative_url }}" alt="">
+    <img src="{{ '/images/npj_gif.gif' | relative_url }}" alt="">
   </div>
 
 <div>
