@@ -96,7 +96,7 @@ redirect_from:
         research with me, please feel free to drop me an email.
       </p>
     </div>
-    <img src="{{ '/images/MRS23.gif' | relative_url }}" alt="">
+    <img src="{{ '/images/MRS23_1.gif' | relative_url }}" alt="">
   </div>
 
   <div class="full-row">
