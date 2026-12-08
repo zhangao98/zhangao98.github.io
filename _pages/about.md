@@ -97,7 +97,7 @@ redirect_from:
     research with me, please feel free to drop me an email.
   </p>
 </div>
-<img src="{{ '/images/openings.png' | relative_url }}" alt="">
+<img src="{{ '/images/MRS23.gif' | relative_url }}" alt="">
 
   <div class="full-row">
     <h1 style="color: #2e59b8; margin-top: 0;">Selected Publications</h1>
