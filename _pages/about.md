@@ -65,7 +65,7 @@ redirect_from:
     }
 
     .about-row > img {
-      width: 400px;
+      width: 420px;
       max-width: none;
     }
   }
