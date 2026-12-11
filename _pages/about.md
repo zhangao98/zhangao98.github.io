@@ -110,8 +110,7 @@ redirect_from:
   <div>
     <span class="paper-title">Co-Optimizing Reconfigurable Environments and Policies for Decentralized Multi-Agent Navigation</span><br>
     <strong>Zhan Gao</strong>, Guang Yang, and Amanda Prorok<br>
-    <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025
-    &middot; <strong><em>Media Promotion by T-RO</em></strong>
+    <strong><em>IEEE Transactions on Robotics (T-RO)</em></strong>, 2025 - <strong><em>Media Promotion by T-RO</em></strong>
   </div>
   <img src="{{ '/images/TRO26.png' | relative_url }}" alt="">
 
